@@ -17,7 +17,7 @@
 - 🔭 **Current Initiative:** Developing **HealthCurve AI** — An OCR-based medication scheduling and clinical management solution
 - 🌱 **Continuous Learning:** Exploring **Go** and **LangChain** for high-performance backend systems and AI agent integrations
 - 🤝 **Collaboration Goals:** Open Source initiatives and Python Software Foundation (PSF) projects
-- 🛠️ **Core Stack:** Python + Flask + SQLite
+- 🛠️ **Core Stack:** Python + Flask + mongoDB
 
 </br>
 
