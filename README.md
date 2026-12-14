@@ -26,7 +26,7 @@
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.reddit.com/user/AmanCodeLogs/" target="_blank">
+  <a href="https://www.reddit.com/user/ACLs960/" target="_blank">
     <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
   </a>
   &nbsp;&nbsp;
